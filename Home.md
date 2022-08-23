@@ -27,11 +27,11 @@ Microsoft Teams and a Facebook Group Chat as a backup
 
 Mentor Assessments
 =============
-* [Formative Assessment 1](Formative Assessment 1)
-* [Formative Assessment 2](Formative Assessment 2)
-* [Formative Assessment 3](Formative Assessment 3)
-* [Formative Assessment 4](Formative Assessment 4)
-* [Formative Assessment 5](Formative Assessment 5)
+* [Formative Assessment 1](Formative-Assessment-1)
+* [Formative Assessment 2](Formative-Assessment-2)
+* [Formative Assessment 3](Formative-Assessment-3)
+* [Formative Assessment 4](Formative-Assessment-4)
+* [Formative Assessment 5](Formative-Assessment-5)
 
 
 Meeting Minutes
