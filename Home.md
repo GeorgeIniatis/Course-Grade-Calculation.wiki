@@ -72,6 +72,6 @@ References
 
 Presentation
 =============
-[Zoom Presentation Recording](https://www.dropbox.com/s/mg9wkl6d4cxayh8/Course%20Grade%20Calculation%20Presentation.mp4?dl=0)
+* [Zoom Presentation Recording](https://www.dropbox.com/s/mg9wkl6d4cxayh8/Course%20Grade%20Calculation%20Presentation.mp4?dl=0)
 
 
